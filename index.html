@@ -1,0 +1,182 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+html, body, #root { margin: 0; min-height: 100%; }
+
+.menu-root {
+    font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #0f1722;
+    color: #eef2f6;
+    max-width: 560px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+.menu-banner {
+    background: linear-gradient(90deg, #b45309, #d97706);
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 10px;
+}
+.menu-header {
+    text-align: center;
+    padding: 28px 16px 20px;
+    background: linear-gradient(160deg, #16222f 0%, #0f1722 100%);
+    border-bottom: 1px solid #22303f;
+}
+.menu-logo {
+    width: 84px; height: 84px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #1d3350, #0e1c2c);
+    border: 2px solid #d4a437;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 30px; font-weight: 900; color: #d4a437;
+}
+.menu-header h1 { font-size: 26px; font-weight: 900; color: #fff; margin: 0; }
+.menu-sub { font-size: 14px; color: #9db0c3; margin-top: 4px; }
+.menu-sub2 { font-size: 12px; color: #6e8296; margin-top: 2px; }
+.menu-section-title {
+    display: flex; align-items: center; gap: 10px;
+    padding: 22px 18px 6px;
+}
+.menu-section-title h2 { font-size: 20px; font-weight: 800; color: #d4a437; margin: 0; }
+.menu-count { font-size: 12px; color: #7d92a6; font-weight: 600; }
+.menu-line { flex: 1; height: 1px; background: #22303f; }
+.menu-group-label {
+    padding: 14px 20px 0;
+    font-size: 14px; font-weight: 700; color: #8fa6bb;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 12px 14px 4px;
+}
+.menu-card {
+    background: #17222e;
+    border: 1px solid #243241;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+}
+.menu-photo {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #f4f6f8;
+    object-fit: contain;
+    display: block;
+}
+.menu-info { padding: 8px 10px 10px; flex: 1; display: flex; flex-direction: column; }
+.menu-name { font-size: 13.5px; font-weight: 700; line-height: 1.45; color: #f2f6fa; }
+.menu-spec { font-size: 11px; color: #8ba1b5; margin-top: 2px; }
+.menu-warranty {
+    display: inline-block;
+    font-size: 10.5px; font-weight: 700;
+    color: #7fd6a0;
+    background: rgba(60, 180, 110, .12);
+    border: 1px solid rgba(60, 180, 110, .35);
+    border-radius: 20px;
+    padding: 1px 8px;
+    margin-top: 5px;
+    width: fit-content;
+}
+.menu-price-row { margin-top: auto; padding-top: 8px; }
+.menu-price { font-size: 17px; font-weight: 900; color: #d4a437; }
+.menu-price small { font-size: 11px; font-weight: 700; color: #b08d2e; }
+.menu-offer {
+    margin: 18px 14px 0;
+    border: 2px solid #d4a437;
+    border-radius: 16px;
+    background: linear-gradient(160deg, #1c2a3a 0%, #14202d 100%);
+    padding: 14px 12px 16px;
+    text-align: center;
+}
+.menu-offer-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #b45309, #d97706);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 20px;
+    padding: 3px 16px;
+    margin-bottom: 12px;
+}
+.menu-offer-photos {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+.menu-offer-photos figure {
+    margin: 0;
+    flex: 1;
+    max-width: 140px;
+}
+.menu-offer-photos img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #243241;
+    display: block;
+}
+.menu-offer-photos figcaption {
+    font-size: 10.5px;
+    color: #c7d4e0;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+.menu-offer-bundle {
+    margin-top: 12px;
+    font-size: 17px;
+    font-weight: 900;
+    color: #d4a437;
+    white-space: nowrap;
+}
+.menu-offer-days {
+    margin-top: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #e8b04b;
+}
+.menu-footer {
+    text-align: center;
+    padding: 26px 18px 34px;
+    border-top: 1px solid #22303f;
+    margin-top: 22px;
+}
+.menu-note { font-size: 13px; color: #9db0c3; line-height: 1.8; }
+.menu-contact {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 14px;
+    flex-wrap: wrap;
+}
+.menu-contact-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 138px;
+    padding: 11px 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+}
+.menu-contact-btn.whatsapp {
+    background: #1faa53;
+    color: #ffffff;
+}
+.menu-contact-btn.call {
+    background: transparent;
+    color: #d4a437;
+    border: 1.5px solid #d4a437;
+}
+.menu-contact-label { font-size: 15px; }
+.menu-contact-num { font-size: 13px; letter-spacing: 0.5px; opacity: 0.92; }
+.menu-brand { font-size: 12px; color: #5b7186; margin-top: 14px; }
+
+@media (min-width: 768px) {
+    .menu-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+</style><title>محل القدس — المنيو</title><meta name="description" content="منيو محل القدس: أسعار المنتجات والأجهزة المتاحة في المحل."><meta name="theme-color" content="#0f1722"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="29-apple-touch-icon.png"><link rel="icon" href="1-favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="26-icon-192.png"><style>html,body{background:#0f1722;margin:0;padding:0}</style></head><body><div class="menu-root" dir="rtl" lang="ar"><div class="menu-banner">مسودة مبدئية • لسه بنضيف باقي المنتجات</div><header class="menu-header"><div class="menu-logo">القدس</div><h1>محل القدس</h1><div class="menu-sub">موبايلات وإكسسوارات وخدمات دفع إلكتروني</div><div class="menu-sub2">المنوات - الجيزة</div></header><section class="menu-offer"><div class="menu-offer-badge">عرض خاص</div><div class="menu-offer-photos"><figure><img src="2-img-01.jpg" alt="سماعة U19 ستيريو"/><figcaption>سماعة U19 ستيريو</figcaption></figure><figure><img src="3-img-02.jpg" alt="سماعة دولفين DR01"/><figcaption>سماعة دولفين DR01</figcaption></figure><figure><img src="4-img-03.jpg" alt="سماعة YLSAN HF-01"/><figcaption>سماعة YLSAN HF-01</figcaption></figure></div><div class="menu-offer-bundle">3 سماعات بسعر سماعة واحدة بـ 50 ج.م</div><div class="menu-offer-days">العرض ساري يوم الخميس والجمعة • 3 و4 ديسمبر بس</div></section><div class="menu-section-title"><h2>السماعات</h2><span class="menu-count">21 منتج</span><div class="menu-line"></div></div><div class="menu-grid"><div class="menu-card"><img class="menu-photo" src="5-img-04.jpg" alt="سماعة YLSAN HF-01"/><div class="menu-info"><div class="menu-name">سماعة YLSAN HF-01</div><div class="menu-price-row"><span class="menu-price">20 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="6-img-05.jpg" alt="سماعة SMS Q900"/><div class="menu-info"><div class="menu-name">سماعة SMS Q900</div><div class="menu-price-row"><span class="menu-price">20 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="7-img-06.jpg" alt="سماعة U19 ستيريو"/><div class="menu-info"><div class="menu-name">سماعة U19 ستيريو</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="8-img-07.jpg" alt="سماعة SY-9"/><div class="menu-info"><div class="menu-name">سماعة SY-9</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="9-img-08.jpg" alt="سماعة دولفين DR01"/><div class="menu-info"><div class="menu-name">سماعة دولفين DR01</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="10-img-09.jpg" alt="سماعة ياسون أصلية CX330"/><div class="menu-info"><div class="menu-name">سماعة ياسون أصلية CX330</div><div class="menu-price-row"><span class="menu-price">30 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="11-img-10.jpg" alt="سماعة سبورت"/><div class="menu-info"><div class="menu-name">سماعة سبورت</div><div class="menu-price-row"><span class="menu-price">30 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="12-img-11.jpg" alt="سماعة بلو D42"/><div class="menu-info"><div class="menu-name">سماعة بلو D42</div><div class="menu-price-row"><span class="menu-price">35 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="13-img-12.jpg" alt="سماعة Pantone"/><div class="menu-info"><div class="menu-name">سماعة Pantone</div><div class="menu-price-row"><span class="menu-price">40 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="14-img-13.jpg" alt="سماعة SENYA SH-28"/><div class="menu-info"><div class="menu-name">سماعة SENYA SH-28</div><div class="menu-spec">متوفرة بألوان</div><div class="menu-price-row"><span class="menu-price">40 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="15-img-14.jpg" alt="سماعة ياسون X2 إكسترا باس"/><div class="menu-info"><div class="menu-name">سماعة ياسون X2 إكسترا باس</div><div class="menu-price-row"><span class="menu-price">45 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="16-img-15.jpg" alt="سماعة سترونج D17"/><div class="menu-info"><div class="menu-name">سماعة سترونج D17</div><div class="menu-price-row"><span class="menu-price">50 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="17-img-16.jpg" alt="سماعة نمبر 1 A-20"/><div class="menu-info"><div class="menu-name">سماعة نمبر 1 A-20</div><div class="menu-price-row"><span class="menu-price">55 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="18-img-17.jpg" alt="سماعة FC Heydr FC-H5"/><div class="menu-info"><div class="menu-name">سماعة FC Heydr FC-H5</div><span class="menu-warranty">ضمان سنة</span><div class="menu-price-row"><span class="menu-price">75 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="19-img-18.jpg" alt="سماعة ديجيتال GD EP-03"/><div class="menu-info"><div class="menu-name">سماعة ديجيتال GD EP-03</div><div class="menu-price-row"><span class="menu-price">75 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="20-img-19.jpg" alt="تشكيل سماعات K3 PRO"/><div class="menu-info"><div class="menu-name">تشكيل سماعات K3 PRO</div><div class="menu-spec">٤ موديلات</div><span class="menu-warranty">ضمان سنة</span><div class="menu-price-row"><span class="menu-price">100 <small>ج.م</small></span></div></div></div></div><div class="menu-group-label">سماعات 3TECH • ضمان سنتين</div><div class="menu-grid"><div class="menu-card"><img class="menu-photo" src="21-img-20.jpg" alt="سماعة 3TECH TE004 أبيض"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE004 أبيض</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">150 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="22-img-21.jpg" alt="سماعة 3TECH TE201"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE201</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="23-img-22.jpg" alt="سماعة 3TECH TE200 تايب سي"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE200 تايب سي</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="24-img-23.jpg" alt="سماعة 3TECH"/><div class="menu-info"><div class="menu-name">سماعة 3TECH</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="25-img-24.jpg" alt="سماعة 3Tech تايب سي"/><div class="menu-info"><div class="menu-name">سماعة 3Tech تايب سي</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">250 <small>ج.م</small></span></div></div></div></div><footer class="menu-footer"><div class="menu-note">الأسعار شاملة • للطلب أو الاستفسار:</div><div class="menu-contact"><a class="menu-contact-btn whatsapp" href="https://wa.me/201028919290" target="_blank" rel="noopener"><span class="menu-contact-label">واتساب</span><span class="menu-contact-num" dir="ltr">01028919290</span></a><a class="menu-contact-btn call" href="tel:+201055923344"><span class="menu-contact-label">اتصل بينا</span><span class="menu-contact-num" dir="ltr">01055923344</span></a></div><div class="menu-brand">محل القدس © 2026</div></footer></div></body></html>
