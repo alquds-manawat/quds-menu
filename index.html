@@ -313,6 +313,39 @@ html, body, #root { margin: 0; min-height: 100%; }
 }
 
 </style>
+<style>
+/* ==== search (quds-menu) ==== */
+.menu-search {
+    position: sticky; top: 0; z-index: 40;
+    padding: 10px 14px 8px; background: rgba(15,23,34,.97);
+    border-bottom: 1px solid #22303f;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.menu-search-box {
+    display: flex; align-items: center; gap: 8px;
+    background: #17222e; border: 1.5px solid #243241; border-radius: 14px;
+    padding: 0 12px; height: 44px;
+}
+.menu-search-box:focus-within { border-color: #d4a437; }
+.menu-search-ico { color: #d4a437; flex: 0 0 auto; }
+.menu-search-input {
+    flex: 1; min-width: 0; border: none; outline: none; background: transparent;
+    color: #eef2f6; font-family: inherit; font-size: 15px; font-weight: 600;
+    padding: 10px 0; -webkit-appearance: none; appearance: none;
+}
+.menu-search-input::placeholder { color: #6f8598; font-weight: 600; }
+.menu-search-input::-webkit-search-cancel-button { display: none; }
+.menu-search-clear {
+    flex: 0 0 auto; border: none; background: #22303f; color: #c7d4e0;
+    width: 24px; height: 24px; border-radius: 50%; font-size: 12px; line-height: 1;
+    cursor: pointer; padding: 0; font-family: inherit;
+}
+.menu-search-clear[hidden] { display: none; }
+.menu-card.menu-hide { display: none; }
+.menu-no-match { text-align: center; color: #8fa6bb; font-size: 14px; padding: 26px 18px; }
+.menu-no-match[hidden] { display: none; }
+
+</style>
 </head><body><div class="menu-root" dir="rtl" lang="ar"><div class="menu-banner">مسودة مبدئية • لسه بنضيف باقي المنتجات</div><header class="menu-header"><div class="menu-logo"><img src="27-icon-512.png" alt="شعار محل القدس" width="104" height="104"></div><h1>محل القدس</h1><div class="menu-sub">موبايلات وإكسسوارات وخدمات دفع إلكتروني</div><div class="menu-sub2">المنوات - الجيزة</div></header><section class="menu-teaser"><div class="menu-teaser-text">قريبًا... خصم ٥٠٪ على كل حاجة</div></section><div class="menu-section-title"><h2>السماعات</h2><span class="menu-count">21 منتج</span><div class="menu-line"></div></div><div class="menu-grid"><div class="menu-card"><img class="menu-photo" src="5-img-04.jpg" alt="سماعة YLSAN HF-01"/><div class="menu-info"><div class="menu-name">سماعة YLSAN HF-01</div><div class="menu-price-row"><span class="menu-price">20 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="6-img-05.jpg" alt="سماعة SMS Q900"/><div class="menu-info"><div class="menu-name">سماعة SMS Q900</div><div class="menu-price-row"><span class="menu-price">20 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="7-img-06.jpg" alt="سماعة U19 ستيريو"/><div class="menu-info"><div class="menu-name">سماعة U19 ستيريو</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="8-img-07.jpg" alt="سماعة SY-9"/><div class="menu-info"><div class="menu-name">سماعة SY-9</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="9-img-08.jpg" alt="سماعة دولفين DR01"/><div class="menu-info"><div class="menu-name">سماعة دولفين DR01</div><div class="menu-price-row"><span class="menu-price">25 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="10-img-09.jpg" alt="سماعة ياسون أصلية CX330"/><div class="menu-info"><div class="menu-name">سماعة ياسون أصلية CX330</div><div class="menu-price-row"><span class="menu-price">30 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="11-img-10.jpg" alt="سماعة سبورت"/><div class="menu-info"><div class="menu-name">سماعة سبورت</div><div class="menu-price-row"><span class="menu-price">30 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="12-img-11.jpg" alt="سماعة بلو D42"/><div class="menu-info"><div class="menu-name">سماعة بلو D42</div><div class="menu-price-row"><span class="menu-price">35 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="13-img-12.jpg" alt="سماعة Pantone"/><div class="menu-info"><div class="menu-name">سماعة Pantone</div><div class="menu-price-row"><span class="menu-price">40 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="14-img-13.jpg" alt="سماعة SENYA SH-28"/><div class="menu-info"><div class="menu-name">سماعة SENYA SH-28</div><div class="menu-spec">متوفرة بألوان</div><div class="menu-price-row"><span class="menu-price">40 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="15-img-14.jpg" alt="سماعة ياسون X2 إكسترا باس"/><div class="menu-info"><div class="menu-name">سماعة ياسون X2 إكسترا باس</div><div class="menu-price-row"><span class="menu-price">45 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="16-img-15.jpg" alt="سماعة سترونج D17"/><div class="menu-info"><div class="menu-name">سماعة سترونج D17</div><div class="menu-price-row"><span class="menu-price">50 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="17-img-16.jpg" alt="سماعة نمبر 1 A-20"/><div class="menu-info"><div class="menu-name">سماعة نمبر 1 A-20</div><div class="menu-price-row"><span class="menu-price">55 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="18-img-17.jpg" alt="سماعة FC Heydr FC-H5"/><div class="menu-info"><div class="menu-name">سماعة FC Heydr FC-H5</div><span class="menu-warranty">ضمان سنة</span><div class="menu-price-row"><span class="menu-price">75 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="19-img-18.jpg" alt="سماعة ديجيتال GD EP-03"/><div class="menu-info"><div class="menu-name">سماعة ديجيتال GD EP-03</div><div class="menu-price-row"><span class="menu-price">75 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="20-img-19.jpg" alt="تشكيل سماعات K3 PRO"/><div class="menu-info"><div class="menu-name">تشكيل سماعات K3 PRO</div><div class="menu-spec">٤ موديلات</div><span class="menu-warranty">ضمان سنة</span><div class="menu-price-row"><span class="menu-price">100 <small>ج.م</small></span></div></div></div></div><div class="menu-group-label">سماعات 3TECH • ضمان سنتين</div><div class="menu-grid"><div class="menu-card"><img class="menu-photo" src="21-img-20.jpg" alt="سماعة 3TECH TE004 أبيض"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE004 أبيض</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">150 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="22-img-21.jpg" alt="سماعة 3TECH TE201"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE201</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="23-img-22.jpg" alt="سماعة 3TECH TE200 تايب سي"/><div class="menu-info"><div class="menu-name">سماعة 3TECH TE200 تايب سي</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="24-img-23.jpg" alt="سماعة 3TECH"/><div class="menu-info"><div class="menu-name">سماعة 3TECH</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">225 <small>ج.م</small></span></div></div></div><div class="menu-card"><img class="menu-photo" src="25-img-24.jpg" alt="سماعة 3Tech تايب سي"/><div class="menu-info"><div class="menu-name">سماعة 3Tech تايب سي</div><span class="menu-warranty">ضمان سنتين</span><div class="menu-price-row"><span class="menu-price">250 <small>ج.م</small></span></div></div></div></div><footer class="menu-footer"><div class="menu-note">الأسعار شاملة • للطلب أو الاستفسار:</div><div class="menu-contact"><a class="menu-contact-btn whatsapp" href="https://wa.me/201028919290" target="_blank" rel="noopener"><span class="menu-contact-label">واتساب</span><span class="menu-contact-num" dir="ltr">01028919290</span></a><a class="menu-contact-btn call" href="tel:+201055923344"><span class="menu-contact-label">اتصل بينا</span><span class="menu-contact-num" dir="ltr">01055923344</span></a></div><div class="menu-install-wrap"><button id="installBtn" class="menu-install-btn" hidden type="button">ثبّت المنيو على الشاشة</button></div><div class="menu-brand">محل القدس © 2026</div></footer></div><script>
 window.__installEvt=null;
 addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__installEvt=e;var b=document.getElementById('installBtn');if(b){b.hidden=false;}});
@@ -545,6 +578,120 @@ if('serviceWorker' in navigator){addEventListener('load',function(){navigator.se
 
     items = load();
     render();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+<script>
+(function () {
+  'use strict';
+  function normName(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي')
+      .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+
+  var input, clearBtn, noMatch, titleCount, baseCount, cards = [], grids = [], labels = [];
+
+  function apply() {
+    var q = normName(input.value).split(' ').filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = true;
+      if (q.length) {
+        for (var i = 0; i < q.length; i++) {
+          if (c.__q.indexOf(q[i]) < 0) { ok = false; break; }
+        }
+      }
+      if (ok) { c.classList.remove('menu-hide'); shown++; } else { c.classList.add('menu-hide'); }
+    });
+    grids.forEach(function (g) {
+      g.style.display = g.querySelectorAll('.menu-card:not(.menu-hide)').length ? '' : 'none';
+    });
+    labels.forEach(function (l) {
+      var n = l.nextElementSibling;
+      if (n && n.classList.contains('menu-grid')) {
+        l.style.display = n.style.display === 'none' ? 'none' : '';
+      }
+    });
+    if (titleCount) {
+      titleCount.textContent = q.length ? (shown ? (shown + ' من ' + cards.length + ' منتج') : '') : baseCount;
+    }
+    noMatch.hidden = !(q.length && !shown);
+    clearBtn.hidden = !input.value;
+  }
+
+  function clear() {
+    input.value = '';
+    apply();
+    input.focus();
+  }
+
+  function init() {
+    var header = document.querySelector('.menu-header');
+    if (!header) { return; }
+
+    var bar = document.createElement('div');
+    bar.className = 'menu-search';
+    var box = document.createElement('div');
+    box.className = 'menu-search-box';
+    box.innerHTML = '<svg class="menu-search-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20.5 20.5l-3.9-3.9"></path></svg>';
+
+    input = document.createElement('input');
+    input.type = 'search';
+    input.id = 'menuSearch';
+    input.className = 'menu-search-input';
+    input.placeholder = 'ابحث عن منتج…';
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.setAttribute('aria-label', 'ابحث عن منتج');
+
+    clearBtn = document.createElement('button');
+    clearBtn.type = 'button';
+    clearBtn.className = 'menu-search-clear';
+    clearBtn.textContent = '✕';
+    clearBtn.hidden = true;
+    clearBtn.setAttribute('aria-label', 'مسح البحث');
+    clearBtn.addEventListener('click', clear);
+
+    box.appendChild(input);
+    box.appendChild(clearBtn);
+    bar.appendChild(box);
+    header.parentNode.insertBefore(bar, header.nextSibling);
+
+    titleCount = document.querySelector('.menu-count');
+    baseCount = titleCount ? titleCount.textContent : '';
+
+    cards = [].slice.call(document.querySelectorAll('.menu-card')).filter(function (c) {
+      var n = c.querySelector('.menu-name');
+      if (!n) { return false; }
+      c.__q = normName(n.textContent);
+      return true;
+    });
+    grids = [].slice.call(document.querySelectorAll('.menu-grid'));
+    labels = [].slice.call(document.querySelectorAll('.menu-group-label'));
+
+    noMatch = document.createElement('div');
+    noMatch.className = 'menu-no-match';
+    noMatch.hidden = true;
+    noMatch.textContent = 'مفيش منتج بالبحث ده';
+    var last = grids.length ? grids[grids.length - 1] : null;
+    if (last && last.parentNode) { last.parentNode.insertBefore(noMatch, last.nextSibling); }
+    else { document.querySelector('.menu-root').appendChild(noMatch); }
+
+    input.addEventListener('input', apply);
+    input.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { clear(); }
+    });
+    apply();
   }
 
   if (document.readyState === 'loading') {
