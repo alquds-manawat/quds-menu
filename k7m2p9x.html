@@ -33,7 +33,9 @@
   .topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 10px}
   .topbar h1{font-size:18px;margin:0}
   .link{color:var(--gold);font-size:13px;font-weight:700;text-decoration:none}
-  .inst{height:34px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);border-radius:10px;font-size:12.5px;font-weight:800;padding:0 12px}
+  .inst{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9998;height:42px;
+    border:1.5px solid var(--gold);background:var(--card);color:var(--gold);border-radius:12px;
+    font-size:13.5px;font-weight:800;padding:0 18px;box-shadow:0 8px 22px rgba(0,0,0,.4)}
   .search{position:relative;margin-bottom:10px}
   .search input{padding-inline-end:38px}
   .search svg{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted);pointer-events:none}
