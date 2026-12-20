@@ -277,6 +277,7 @@
 /* ===== تثبيت اللوحة كتطبيق + service worker ===== */
 (function(){
   var deferred=null, btn=document.getElementById('installBtn');
+  if(btn && btn.parentElement && btn.parentElement.id!=='__body'){ document.body.appendChild(btn); }
   window.addEventListener('beforeinstallprompt', function(e){
     e.preventDefault(); deferred=e;
     if(btn){ btn.classList.remove('hidden'); btn.textContent='ثبّت اللوحة'; }
