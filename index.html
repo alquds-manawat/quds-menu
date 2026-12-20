@@ -940,17 +940,32 @@ if('serviceWorker' in navigator){addEventListener('load',function(){navigator.se
       '</div>';
     return d;
   }
+  function gridFor(section){
+    var g=document.querySelectorAll('.menu-grid');
+    var titles=document.querySelectorAll('.menu-section-title');
+    for(var i=0;i<titles.length;i++){
+      var h=titles[i].querySelector('h2');
+      if(h && section && h.textContent.trim()===section){
+        var n=titles[i].nextElementSibling;
+        if(n && n.classList.contains('menu-grid')) return n;
+      }
+    }
+    return g[0]||null;
+  }
   function apply(data){
-    var grid=document.querySelector('.menu-grid');
-    if(!grid || !data || !data.items) return;
+    var first=document.querySelector('.menu-grid');
+    if(!first || !data || !data.items) return;
     var map={};
-    [].forEach.call(grid.querySelectorAll('.menu-card'), function(c){
+    [].forEach.call(document.querySelectorAll('.menu-grid .menu-card'), function(c){
       var n=c.querySelector('.menu-name');
       if(n) map[n.textContent.trim()]=c;
     });
     data.items.forEach(function(it){
       var card=map[it.name];
-      if(!card && !it.hidden){ card=mkCard(it); grid.appendChild(card); map[it.name]=card; }
+      if(!card && !it.hidden){
+        var target=gridFor(it.section)||first;
+        card=mkCard(it); target.appendChild(card); map[it.name]=card;
+      }
       if(!card) return;
       if(it.hidden){ card.style.display='none'; return; }
       card.style.display='';
