@@ -1,0 +1,451 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-20T23:14:00+02:00",
+ "appliedAtMs": 1797800474342,
+ "sections": [
+  "السماعات",
+  "الكابلات"
+ ],
+ "items": [
+  {
+   "name": "سماعة YLSAN HF-01",
+   "price": 30,
+   "old": 45,
+   "brand": "YLSAN",
+   "section": "السماعات",
+   "order": 0,
+   "img": "5-img-04.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة SMS Q900",
+   "price": 30,
+   "old": 40,
+   "brand": "SMS",
+   "section": "السماعات",
+   "order": 1,
+   "img": "6-img-05.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة U19 ستيريو",
+   "price": 30,
+   "old": 50,
+   "brand": "U19",
+   "section": "السماعات",
+   "order": 2,
+   "img": "7-img-06.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة SY-9",
+   "price": 40,
+   "old": 50,
+   "brand": "SY-9",
+   "section": "السماعات",
+   "order": 3,
+   "img": "8-img-07.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة دولفين DR01",
+   "price": 35,
+   "old": 50,
+   "brand": "دولفين",
+   "section": "السماعات",
+   "order": 4,
+   "img": "9-img-08.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة ياسون أصلية CX330",
+   "price": 50,
+   "old": 60,
+   "brand": "ياسون",
+   "section": "السماعات",
+   "order": 5,
+   "img": "10-img-09.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة سبورت",
+   "price": 30,
+   "old": 60,
+   "brand": "سبورت",
+   "section": "السماعات",
+   "order": 6,
+   "img": "11-img-10.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة بلو D42",
+   "price": 50,
+   "old": 70,
+   "brand": "بلو",
+   "section": "السماعات",
+   "order": 7,
+   "img": "12-img-11.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة Pantone",
+   "price": 60,
+   "old": 80,
+   "brand": "Pantone",
+   "section": "السماعات",
+   "order": 8,
+   "img": "13-img-12.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة SENYA SH-28",
+   "price": 60,
+   "old": 80,
+   "brand": "SENYA",
+   "section": "السماعات",
+   "order": 9,
+   "img": "14-img-13.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة ياسون X2 إكسترا باس",
+   "price": 60,
+   "old": 90,
+   "brand": "ياسون",
+   "section": "السماعات",
+   "order": 10,
+   "img": "15-img-14.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة سترونج D17",
+   "price": 80,
+   "old": 100,
+   "brand": "سترونج",
+   "section": "السماعات",
+   "order": 11,
+   "img": "16-img-15.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة NUMBER ONE NO-29",
+   "price": 70,
+   "old": 100,
+   "brand": "نمبر 1",
+   "section": "السماعات",
+   "order": 27,
+   "img": "new-07-number-one-no29.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة Samsung AKG",
+   "price": 70,
+   "old": 100,
+   "brand": "Samsung",
+   "section": "السماعات",
+   "order": 31,
+   "img": "new-13-samsung-akg.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة نمبر 1 A-20",
+   "price": 60,
+   "old": 110,
+   "brand": "نمبر 1",
+   "section": "السماعات",
+   "order": 12,
+   "img": "17-img-16.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة Ayunwish AW-962",
+   "price": 80,
+   "old": 110,
+   "brand": "Ayunwish",
+   "section": "السماعات",
+   "order": 21,
+   "img": "new-01-ayunwish-aw962.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة NUMBER ONE NO-5",
+   "price": 75,
+   "old": 110,
+   "brand": "نمبر 1",
+   "section": "السماعات",
+   "order": 23,
+   "img": "new-03-number-one-no5.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 2A ELHADARY 2A-03",
+   "price": 80,
+   "old": 120,
+   "brand": "2A ELHADARY",
+   "section": "السماعات",
+   "order": 22,
+   "img": "new-02-2a-elhadary-2a03.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة NUMBER ONE A-70",
+   "price": 100,
+   "old": 140,
+   "brand": "نمبر 1",
+   "section": "السماعات",
+   "order": 25,
+   "img": "new-05-number-one-a70.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة NUMBER ONE A-50",
+   "price": 100,
+   "old": 140,
+   "brand": "نمبر 1",
+   "section": "السماعات",
+   "order": 26,
+   "img": "new-06-number-one-a50.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة FC Heydr FC-H5",
+   "price": 120,
+   "old": 150,
+   "brand": "FC",
+   "section": "السماعات",
+   "order": 13,
+   "img": "18-img-17.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة ديجيتال GD EP-03",
+   "price": 100,
+   "old": 150,
+   "brand": "ديجيتال",
+   "section": "السماعات",
+   "order": 14,
+   "img": "19-img-18.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة REMAX X4",
+   "price": 110,
+   "old": 150,
+   "brand": "REMAX",
+   "section": "السماعات",
+   "order": 28,
+   "img": "new-08-remax-x4.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة XOOXI K1R",
+   "price": 110,
+   "old": 150,
+   "brand": "XOOXI",
+   "section": "السماعات",
+   "order": 29,
+   "img": "new-09-xooxi-k1r.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة Blue R10",
+   "price": 110,
+   "old": 150,
+   "brand": "بلو",
+   "section": "السماعات",
+   "order": 30,
+   "img": "new-10-blue-r10.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 2A ELHADARY 2A-666",
+   "price": 130,
+   "old": 170,
+   "brand": "2A ELHADARY",
+   "section": "السماعات",
+   "order": 24,
+   "img": "new-04-2a-elhadary-2a666.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "تشكيل سماعات K3 PRO",
+   "price": 150,
+   "old": 200,
+   "brand": "K3 PRO",
+   "section": "السماعات",
+   "order": 15,
+   "img": "20-img-19.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 3TECH TE004 أبيض",
+   "price": 200,
+   "old": 300,
+   "brand": "3TECH",
+   "section": "السماعات",
+   "order": 16,
+   "img": "21-img-20.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 3TECH TE201",
+   "price": 300,
+   "old": 450,
+   "brand": "3TECH",
+   "section": "السماعات",
+   "order": 17,
+   "img": "22-img-21.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 3TECH TE200 تايب سي",
+   "price": 350,
+   "old": 450,
+   "brand": "3TECH",
+   "section": "السماعات",
+   "order": 18,
+   "img": "23-img-22.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 3TECH",
+   "price": 350,
+   "old": 450,
+   "brand": "3TECH",
+   "section": "السماعات",
+   "order": 19,
+   "img": "24-img-23.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة 3Tech تايب سي",
+   "price": 350,
+   "old": 500,
+   "brand": "3TECH",
+   "section": "السماعات",
+   "order": 20,
+   "img": "25-img-24.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "سماعة بلوتوث Oraimo Necklace Lite OEB-311",
+   "price": 750,
+   "old": 850,
+   "brand": "Oraimo",
+   "section": "السماعات",
+   "order": 33,
+   "img": "new-12-oraimo-necklace-lite.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "ساعة سمارت Oraimo Watch 5 Lite",
+   "price": 1000,
+   "old": 1100,
+   "brand": "Oraimo",
+   "section": "السماعات",
+   "order": 32,
+   "img": "new-11-oraimo-watch5-lite.jpg",
+   "hidden": 1
+  },
+  {
+   "name": "كابل One DEPOT S02T تايب سي",
+   "price": 20,
+   "old": 0,
+   "brand": "One DEPOT",
+   "section": "الكابلات",
+   "order": 34,
+   "img": "cable-v3-01-one-depot-s02t.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل PEIMA آيفون Lightning",
+   "price": 75,
+   "old": 0,
+   "brand": "PEIMA",
+   "section": "الكابلات",
+   "order": 35,
+   "img": "cable-v3-02-peima-lightning.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل 3TECH ميكرو TM002",
+   "price": 100,
+   "old": 0,
+   "brand": "3TECH",
+   "section": "الكابلات",
+   "order": 36,
+   "img": "cable-v3-03-3tech-tm002.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل 3TECH تايب سي TT002",
+   "price": 110,
+   "old": 0,
+   "brand": "3TECH",
+   "section": "الكابلات",
+   "order": 37,
+   "img": "cable-v3-04-3tech-tt002.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل FC FC-C8 تايب سي في تايب سي",
+   "price": 120,
+   "old": 0,
+   "brand": "FC",
+   "section": "الكابلات",
+   "order": 38,
+   "img": "cable-v3-05-fc-c8.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل 3TECH آيفون Lightning TL002",
+   "price": 120,
+   "old": 0,
+   "brand": "3TECH",
+   "section": "الكابلات",
+   "order": 39,
+   "img": "cable-v3-06-3tech-tl002.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل FC FC-C7 تايب سي في آيفون",
+   "price": 130,
+   "old": 0,
+   "brand": "FC",
+   "section": "الكابلات",
+   "order": 40,
+   "img": "cable-v3-07-fc-c7.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل MAJENTIK تايب سي",
+   "price": 140,
+   "old": 0,
+   "brand": "MAJENTIK",
+   "section": "الكابلات",
+   "order": 41,
+   "img": "cable-v3-08-majentik-typec.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابل ROPETEL EH-350 تايب سي في تايب سي",
+   "price": 150,
+   "old": 0,
+   "brand": "ROPETEL",
+   "section": "الكابلات",
+   "order": 42,
+   "img": "cable-v3-09-ropetel-eh350.jpg",
+   "hidden": 0
+  },
+  {
+   "name": "كابلات K3 Pro القرشي k-33 / k-32 آيفون",
+   "price": 150,
+   "old": 0,
+   "brand": "K3 PRO",
+   "section": "الكابلات",
+   "order": 43,
+   "img": "cable-v3-10-k3-pro.jpg",
+   "hidden": 0
+  }
+ ]
+}

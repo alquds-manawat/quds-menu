@@ -920,4 +920,61 @@ if('serviceWorker' in navigator){addEventListener('load',function(){navigator.se
   } else { init(); }
 })();
 </script>
+
+<script>
+/* ===== طبقة الأسعار: بتقرا menu.json وتحدّث الأسعار وتخفي اللي مش متوفر ===== */
+(function(){
+  function mkCard(it){
+    var d=document.createElement('div');
+    d.className='menu-card';
+    d.setAttribute('data-brand', it.brand||'');
+    d.setAttribute('data-price', String(it.price));
+    d.setAttribute('data-available','1');
+    var img=it.img||'27-icon-512.png';
+    d.innerHTML='<img class="menu-photo" src="'+img+'" alt="'+it.name+'">'+
+      '<div class="menu-info"><div class="menu-name">'+it.name+'</div>'+
+      '<span class="menu-avail">متوفر</span><div class="menu-price-row">'+
+      '<span class="menu-price">'+it.price+' <small>ج.م</small></span>'+
+      '<span class="menu-old-price">'+(it.old||'')+'</span></div>'+
+      '<button class="qcart-add" type="button" aria-label="اطلب '+it.name+'">اطلب</button>'+
+      '</div>';
+    return d;
+  }
+  function apply(data){
+    var grid=document.querySelector('.menu-grid');
+    if(!grid || !data || !data.items) return;
+    var map={};
+    [].forEach.call(grid.querySelectorAll('.menu-card'), function(c){
+      var n=c.querySelector('.menu-name');
+      if(n) map[n.textContent.trim()]=c;
+    });
+    data.items.forEach(function(it){
+      var card=map[it.name];
+      if(!card && !it.hidden){ card=mkCard(it); grid.appendChild(card); map[it.name]=card; }
+      if(!card) return;
+      if(it.hidden){ card.style.display='none'; return; }
+      card.style.display='';
+      card.setAttribute('data-price', String(it.price));
+      var p=card.querySelector('.menu-price');
+      if(p) p.innerHTML=it.price+' <small>ج.م</small>';
+      var o=card.querySelector('.menu-old-price');
+      if(o){ if(it.old && Number(it.old)>Number(it.price)){ o.textContent=it.old; o.style.display=''; } else { o.style.display='none'; } }
+      var av=card.querySelector('.menu-avail'); if(av) av.textContent='متوفر';
+    });
+    [].forEach.call(document.querySelectorAll('.menu-section-title'), function(t){
+      var g=t.nextElementSibling;
+      if(!g || !g.classList.contains('menu-grid')) return;
+      var n=[].filter.call(g.querySelectorAll('.menu-card'), function(c){return c.style.display!=='none';}).length;
+      var cnt=t.querySelector('.menu-count'); if(cnt) cnt.textContent=n+' منتج';
+    });
+  }
+  function load(){
+    fetch('menu.json?t='+Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){ if(d) apply(d); })
+      .catch(function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+})();
+</script>
 </body></html>
