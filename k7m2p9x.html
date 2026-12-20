@@ -86,6 +86,11 @@
     <button class="btn" id="unlock">فتح</button>
     <div class="err" id="gateErr"></div>
   </div>
+  <div class="muted" id="installHint" style="text-align:center;margin-top:10px;line-height:1.8">
+    عايزها أيقونة على تليفونك؟<br>
+    آيفون: زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».<br>
+    أندرويد: قائمة المتصفح ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».
+  </div>
 
   <!-- لوحة التعديل -->
   <div id="panel" class="hidden">
@@ -275,6 +280,7 @@
   window.addEventListener('beforeinstallprompt', function(e){
     e.preventDefault(); deferred=e;
     if(btn){ btn.classList.remove('hidden'); btn.textContent='ثبّت اللوحة'; }
+    var h=document.getElementById('installHint'); if(h) h.classList.add('hidden');
   });
   if(btn){
     btn.addEventListener('click', function(){
