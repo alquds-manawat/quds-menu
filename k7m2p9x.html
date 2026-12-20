@@ -6,6 +6,10 @@
 <meta name="robots" content="noindex,nofollow">
 <title>أسعار المنيو — محل القدس</title>
 <meta name="theme-color" content="#0b241a">
+<link rel="manifest" href="panel-manifest.json">
+<link rel="apple-touch-icon" href="27-icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أسعار المنيو">
 <style>
   :root{--bg:#0b241a;--card:#0f2e21;--card2:#12382a;--line:#1d4a37;--line2:#2a5c45;--text:#eaf3ee;--muted:#9db3a6;--muted2:#7f9a8c;--gold:#d9a83e;--gold-d:#3a2a06;--red:#e2534b}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -29,6 +33,7 @@
   .topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 10px}
   .topbar h1{font-size:18px;margin:0}
   .link{color:var(--gold);font-size:13px;font-weight:700;text-decoration:none}
+  .inst{height:34px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);border-radius:10px;font-size:12.5px;font-weight:800;padding:0 12px}
   .search{position:relative;margin-bottom:10px}
   .search input{padding-inline-end:38px}
   .search svg{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted);pointer-events:none}
@@ -85,6 +90,7 @@
     <div class="topbar">
       <h1>الأسعار</h1>
       <a class="link" href="index.html" target="_blank" rel="noopener">شوف المنيو ↗</a>
+      <button id="installBtn" class="inst hidden" type="button">ثبّت اللوحة</button>
     </div>
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
@@ -258,6 +264,32 @@
     if(exists){ toast("فيه صنف بالاسم ده — عدّل سعره من القائمة"); return; }
     save(n, p, 0, "السماعات", 999).then(function(ok){ if(ok){ $("newName").value=""; $("newPrice").value=""; } });
   });
+})();
+</script>
+<script>
+/* ===== تثبيت اللوحة كتطبيق + service worker ===== */
+(function(){
+  var deferred=null, btn=document.getElementById('installBtn');
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred=e;
+    if(btn){ btn.classList.remove('hidden'); btn.textContent='ثبّت اللوحة'; }
+  });
+  if(btn){
+    btn.addEventListener('click', function(){
+      if(!deferred){ return; }
+      deferred.prompt();
+      deferred.userChoice.then(function(c){
+        if(c && c.outcome==='accepted'){ btn.classList.add('hidden'); }
+        deferred=null;
+      });
+    });
+  }
+  window.addEventListener('appinstalled', function(){ if(btn) btn.classList.add('hidden'); });
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('panel-sw.js', {scope:'./'}).catch(function(){});
+    });
+  }
 })();
 </script>
 </body>
