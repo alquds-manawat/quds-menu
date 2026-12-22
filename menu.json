@@ -1,7 +1,7 @@
 {
  "v": 1,
- "updatedAt": "2026-12-20T23:14:00+02:00",
- "appliedAtMs": 1797800474342,
+ "updatedAt": "2026-12-22T12:05:34+02:00",
+ "appliedAtMs": 1797907781747,
  "sections": [
   "السماعات",
   "الكابلات"
@@ -20,7 +20,7 @@
   {
    "name": "سماعة SMS Q900",
    "price": 30,
-   "old": 40,
+   "old": 50,
    "brand": "SMS",
    "section": "السماعات",
    "order": 1,
@@ -40,7 +40,7 @@
   {
    "name": "سماعة SY-9",
    "price": 40,
-   "old": 50,
+   "old": 60,
    "brand": "SY-9",
    "section": "السماعات",
    "order": 3,
@@ -345,7 +345,7 @@
    "section": "السماعات",
    "order": 32,
    "img": "new-11-oraimo-watch5-lite.jpg",
-   "hidden": 1
+   "hidden": 0
   },
   {
    "name": "كابل One DEPOT S02T تايب سي",
