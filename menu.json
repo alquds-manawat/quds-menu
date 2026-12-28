@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T20:35:12+02:00",
+ "updatedAt": "2026-12-26T00:16:18+02:00",
  "appliedAtMs": 1797964382622,
  "sections": [
   "السماعات",
@@ -335,16 +335,6 @@
    "section": "السماعات",
    "order": 33,
    "img": "new-12-oraimo-necklace-lite.jpg",
-   "hidden": 0
-  },
-  {
-   "name": "ساعة سمارت Oraimo Watch 5 Lite",
-   "price": 1000,
-   "old": 1100,
-   "brand": "Oraimo",
-   "section": "السماعات",
-   "order": 32,
-   "img": "new-11-oraimo-watch5-lite.jpg",
    "hidden": 0
   },
   {
